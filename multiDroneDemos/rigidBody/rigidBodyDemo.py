@@ -68,6 +68,8 @@ R_z = lambda alpha: np.array(
     [0, 0, 1]
 )
 
+# Vertex initialization for the shape we will mess with
+
 initVertexes = [] # Vertexes defines the initial positions of for the drones
 
 for i in range(0,3):
